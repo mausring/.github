@@ -1,1 +1,3 @@
-# .github
+# MAUSRING
+
+Main idea is to create a mouse-like device in form factor of a ring, utilising accelerometer for movements with rotary outer ring allowing for scrolling through endless documentation and specification that we all eventually will face. The motivation behind this project is me being lazy to put my hand back on touchpad/mouse everytime I need to go to next page of the document while my hands are busy drinking coffee or whatever. So for sake of laziness and learning I've decided to try to make my ideal device reality and surely, I will come across some obstacles so I will try my best to document lessons learned in the circuit development, in programming of the software and many more.
